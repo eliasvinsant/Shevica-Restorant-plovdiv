@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ресторант Шевица – Автентична българска кухня в Пловдив</title>
+<meta name="description" content="Ресторант Шевица в Капана, Пловдив – автентична българска кухня, домашна атмосфера и топло гостоприемство. Резервации: 087 784 2288." />
+<meta name="author" content="Ресторант Шевица" />
+<meta property="og:title" content="Ресторант Шевица – Пловдив, Капана" />
+<meta property="og:description" content="Автентична българска кухня в сърцето на Капана." />
+<meta property="og:type" content="restaurant" />
+<meta property="og:locale" content="bg_BG" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+theme: {
+extend: {
+fontFamily: {
+display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+body: ['Inter', 'system-ui', 'sans-serif'],
+},
+colors: {
+background: 'oklch(0.96 0.02 80)',
+foreground: 'oklch(0.20 0.03 40)',
+primary: { DEFAULT: 'oklch(0.42 0.17 25)', foreground: 'oklch(0.97 0.02 80)' },
+secondary: { DEFAULT: 'oklch(0.92 0.025 75)', foreground: 'oklch(0.25 0.04 40)' },
+muted: { DEFAULT: 'oklch(0.93 0.02 80)', foreground: 'oklch(0.45 0.03 50)' },
+accent: { DEFAULT: 'oklch(0.70 0.14 70)', foreground: 'oklch(0.20 0.03 40)' },
+border: 'oklch(0.85 0.02 70)',
+},
+boxShadow: {
+elegant: '0 20px 60px -20px oklch(0.20 0.03 40 / 0.25)',
+},
+},
+},
+};
+</script>
+<style>
+html { scroll-behavior: smooth; }
+body { font-family: Inter, system-ui, sans-serif; background: oklch(0.96 0.02 80); color: oklch(0.20 0.03 40); }
+h1,h2,h3,h4 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }
+.font-display { font-family: "Cormorant Garamond", Georgia, serif; }
+</style>
+</head>
+<body>
+<div class="min-h-screen">
+
+<header class="absolute top-0 left-0 right-0 z-20">
+<nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 md:px-10">
+<a href="#top" class="flex items-center gap-2 text-primary-foreground">
+<span class="font-display text-2xl font-semibold tracking-wide">Шевица</span>
+</a>
+</nav>
+</header>
+
+<section id="top" class="relative flex min-h-screen items-center justify-center overflow-hidden">
+<img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1600&q=80" class="absolute inset-0 h-full w-full object-cover" />
+<div class="absolute inset-0 bg-black/70"></div>
+<div class="relative z-10 text-center text-white px-6">
+<h1 class="text-5xl md:text-7xl">Ресторант Шевица</h1>
+<p class="mt-4">Автентична българска кухня</p>
+</div>
+</section>
+
+<footer class="text-center py-10">
+<p>© <span id="yr"></span> Шевица</p>
+</footer>
+
+</div>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
